@@ -1,5 +1,5 @@
 Welcome to group 301 programming mini-project wiki!
-_________________________________
+
 
     Game description:
 
