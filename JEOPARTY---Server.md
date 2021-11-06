@@ -1,6 +1,8 @@
-
-
 Welcome to group 301 programming mini-project wiki!
+
+
+JEOPARTY - Server
+_________________________________
 
     Game description:
 
