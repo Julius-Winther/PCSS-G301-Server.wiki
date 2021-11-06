@@ -15,7 +15,7 @@ Welcome to group 301 programming mini-project wiki!
 
     How to run the game: 
     Unszip the files from the folder collectively to where you please. 
-    Run the executable file". 
+    Run the "executable file". 
     For further development, the graphic components of the project is made with JavaFX.
 
     How to join a game:
